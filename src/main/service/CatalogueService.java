@@ -1,11 +1,12 @@
-package service;
+package main.service;
 
-import entity.Category;
-import entity.Product;
+
+import main.entity.Category;
+import main.entity.Product;
 
 public class CatalogueService {
 
-    public void addCategory(Category parent,Category child){
+    public void addCategory(Category parent, Category child){
         parent.addSubCategory(child);
     }
 

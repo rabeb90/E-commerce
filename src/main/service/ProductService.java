@@ -1,6 +1,8 @@
-package service;
+package main.service;
 
-import entity.Product;
+
+
+import main.entity.Product;
 
 import java.util.ArrayList;
 import java.util.List;

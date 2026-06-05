@@ -1,4 +1,4 @@
-package entity;
+package main.entity;
 
 import java.math.BigDecimal;
 import java.util.ArrayList;
